@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-02)
+## Unreleased (2026-12-13)
 
 <section class="bug-fixes">
 
@@ -22,6 +22,9 @@
 
 <details>
 
+-   [`8d9dd01`](https://github.com/stdlib-js/stdlib/commit/8d9dd0120158fa0b779cd117c9c8db7e4f865fc4) - **docs:** add missing intro section comment [(#17050)](https://github.com/stdlib-js/stdlib/pull/17050) _(by Philipp Burckhardt)_
+-   [`da86958`](https://github.com/stdlib-js/stdlib/commit/da86958e313ae3353955461406a71a86598ee0dd) - **docs:** add missing intro section [(#17015)](https://github.com/stdlib-js/stdlib/pull/17015) _(by Kartik)_
+-   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`e2a77ec`](https://github.com/stdlib-js/stdlib/commit/e2a77ec64c3b817185334570f41dfc68a5a75a50) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`2861fe4`](https://github.com/stdlib-js/stdlib/commit/2861fe430548bb441cce624fcfe35a66059c5fba) - **chore:** clean-up [(#16062)](https://github.com/stdlib-js/stdlib/pull/16062) _(by Philipp Burckhardt)_
 -   [`a094e80`](https://github.com/stdlib-js/stdlib/commit/a094e80978c6260d4e08ded044c891a80367ebdc) - **test:** migrate `stats/base/dists/normal/logcdf` to ULP-based assertions [(#15712)](https://github.com/stdlib-js/stdlib/pull/15712) _(by Athan Reines)_
@@ -64,9 +67,10 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Kartik
 -   Mara Averick
 -   Philipp Burckhardt
 -   anee3
